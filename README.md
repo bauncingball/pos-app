@@ -18,6 +18,12 @@ npm run dev -- --host
 
 Open the Network URL on a phone on the same Wi-Fi.
 
+## Live app
+
+https://bauncingball.github.io/pos-app/
+
+To publish changes, run `npm run deploy`. It builds the app and pushes it to the `gh-pages` branch, and the site updates within a minute or two.
+
 ## Connect Google Sheets
 
 1. Go to [script.google.com](https://script.google.com) and create a new project.
